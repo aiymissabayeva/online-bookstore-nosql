@@ -1,0 +1,14 @@
+{
+  "orderId": {"$oid": "674000000000000000000301"},
+  "customerId": {"$oid": "674000000000000000000201"},
+  "items": [
+    {
+      "bookId": {"$oid": "674000000000000000000001"},
+      "quantity": {"$numberInt": "2"},
+      "purchasePrice": {"$numberDecimal": "5990.00"}
+    }
+  ],
+  "totalAmount": {"$numberDecimal": "11980.00"},
+  "status": "Confirmed",
+  "createdAt": {"$date": "2026-12-20T10:30:00Z"}
+}
