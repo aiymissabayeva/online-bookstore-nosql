@@ -1,0 +1,7 @@
+{
+  "customerId": {"$oid": "674000000000000000000201"},
+  "name": "Amina Sarsenova",
+  "email": "amina.sarsenova@example.com",
+  "phone": "+77001234567",
+  "address": "25 Turan Avenue, Astana, Kazakhstan"
+}
