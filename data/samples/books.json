@@ -1,0 +1,14 @@
+{
+  "bookId": {"$oid": "674000000000000000000001"},
+  "title": "The Hobbit",
+  "ISBN": "9780547928227",
+  "genre": "Fantasy",
+  "price": {"$numberDecimal": "5990.00"},
+  "stock": {"$numberInt": "45"},
+  "publishedYear": {"$numberInt": "1937"},
+  "ratingAvg": {"$numberDouble": "4.8"},
+  "ratingCount": {"$numberInt": "5"},
+  "authorIds": [
+    {"$oid": "674000000000000000000101"}
+  ]
+}
