@@ -1,0 +1,8 @@
+{
+  "reviewId": {"$oid": "674000000000000000000401"},
+  "customerId": {"$oid": "674000000000000000000201"},
+  "bookId": {"$oid": "674000000000000000000001"},
+  "rating": {"$numberInt": "5"},
+  "comment": "An engaging fantasy adventure with memorable characters.",
+  "createdAt": {"$date": "2026-12-24T14:00:00Z"}
+}
