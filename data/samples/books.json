@@ -1,5 +1,6 @@
+
 {
-  "bookId": {"$oid": "674000000000000000000001"},
+  "_id": {"$oid": "674000000000000000000001"},
   "title": "The Hobbit",
   "ISBN": "9780547928227",
   "genre": "Fantasy",
@@ -8,7 +9,10 @@
   "publishedYear": {"$numberInt": "1937"},
   "ratingAvg": {"$numberDouble": "4.8"},
   "ratingCount": {"$numberInt": "5"},
-  "authorIds": [
-    {"$oid": "674000000000000000000101"}
+  "authors": [
+    {
+      "authorId": {"$oid": "674000000000000000000101"},
+      "name": "J. R. R. Tolkien"
+    }
   ]
 }
