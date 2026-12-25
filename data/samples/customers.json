@@ -1,5 +1,5 @@
 {
-  "customerId": {"$oid": "674000000000000000000201"},
+  "_id": {"$oid": "674000000000000000000201"},
   "name": "Amina Sarsenova",
   "email": "amina.sarsenova@example.com",
   "phone": "+77001234567",
