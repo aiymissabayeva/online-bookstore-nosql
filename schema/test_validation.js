@@ -1,4 +1,4 @@
-const testDB = db.getSiblingDB("online_bookstore_balnur");
+const testDB = db;
 
 // Test 1: Valid author
 const authorId = new ObjectId();

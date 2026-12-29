@@ -1,5 +1,4 @@
-
-const store = db.getSiblingDB("online_bookstore_balnur");
+const store = db;
 
 // 1. Authors collection
 store.createCollection("authors", {
