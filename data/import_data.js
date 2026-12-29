@@ -1,6 +1,6 @@
 const fs = require("fs");
 
-const store = db.getSiblingDB("online_bookstore");
+const store = db;
 
 const collections = [
     "books",

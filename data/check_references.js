@@ -1,4 +1,18 @@
-const store = db.getSiblingDB("online_bookstore");
+const store = db;
+
+const collections = [
+    "authors",
+    "books",
+    "customers",
+    "orders",
+    "reviews"
+];
+
+for (const name of collections) {
+    if (store.getCollection(name).countDocuments({}) === 0) {
+        throw new Error(`Collection ${name} is empty or missing.`);
+    }
+}
 
 function checkReference(
     collection,
