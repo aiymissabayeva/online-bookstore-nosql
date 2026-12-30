@@ -168,3 +168,22 @@ node app/index.js
 The application connects to MongoDB using the official Node.js driver.
 
 Database credentials are stored in .env and are not included in the repository.
+
+
+### Application Operations
+
+Search books (Q1):
+
+```bash
+node app/index.js
+```
+
+Search books and place an order (Q3):
+
+```bash
+node app/index.js --place-order
+```
+
+Order creation and stock reduction are performed within a transaction.
+
+Note: The --place-order option creates a new order and reduces book stock.
