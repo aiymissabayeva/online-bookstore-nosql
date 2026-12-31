@@ -43,6 +43,8 @@ The project combines embedding and referencing to improve read performance and s
 - schema/create_collections.js - Collection schemas, validators and unique indexes.
 - schema/test_validation.js - Validation tests.
 - app/ - Node.js application.
+- queries/midterm/ - 12 CRUD queries, one file per query.
+- docs/midterm/ - Midterm report, UML diagrams and final CRD.
 - .env.example - Environment configuration template.
 
 ## Requirements
@@ -187,3 +189,38 @@ node app/index.js --place-order
 Order creation and stock reduction are performed within a transaction.
 
 Note: The --place-order option creates a new order and reduces book stock.
+
+## Midterm Queries
+
+The folder queries/midterm/ contains 12 queries, one file per query. Each file starts with a comment that states the business question and the number of the workload operation from Assignment 3.
+
+| File | Operation | What it does | Type |
+| --- | --- | --- | --- |
+| q01_search_books.js | 1 | Search books by word, genre and price | Read |
+| q02_book_details.js | 2 | Show a book page and its authors | Read |
+| q03_place_order.js | 3 | Place an order and reduce the stock (transaction) | Write |
+| q04_browse_genre.js | 4 | Show the best rated Fantasy books | Read |
+| q05_order_history.js | 5 | Show the last 5 orders of a customer | Read |
+| q06_book_reviews.js | 6 | Show the latest reviews of the most reviewed book | Read |
+| q07_update_order_status.js | 7 | Mark the oldest confirmed order as shipped | Write |
+| q08_submit_review.js | 8 | Add a review and update the book rating (transaction) | Write |
+| q09_add_books.js | 9 | Add a new author and two books | Write |
+| q10_rename_author.js | 9 | Correct the author's name in all copies (transaction) | Write |
+| q11_delete_books.js | 9 | Delete the books added in Q9 | Write |
+| q12_monthly_sales.js | 10 | Count orders and revenue for each month | Read |
+
+### Run the Queries
+
+Connect to the database with mongosh from the project root (step 2) and load a file:
+
+```javascript
+load("queries/midterm/q01_search_books.js")
+```
+
+Run the other files in the same way.
+
+Notes:
+
+- Q3, Q7, Q8, Q9, Q10 and Q11 change data. Run them in a test database.
+- Run Q9, Q10 and Q11 in this order: Q9 adds the books, Q10 corrects the author's name, Q11 deletes the books.
+- Q3, Q8 and Q10 use transactions. They work in MongoDB Atlas or in a local replica set, but not on a standalone local server.
